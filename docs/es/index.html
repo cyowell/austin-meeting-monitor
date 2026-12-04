@@ -242,26 +242,26 @@
     <main class="container">
         <div class="stats">
             <div class="stat">
-                <div class="stat-number">1</div>
+                <div class="stat-number">0</div>
                 <div class="stat-label">Próximas</div>
             </div>
             <div class="stat">
                 <a href="/archives/" style="text-decoration: none; display: block; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-                    <div class="stat-number">10,031</div>
+                    <div class="stat-number">10,033</div>
                     <div class="stat-label">Archivadas</div>
                 </a>
             </div>
             <div class="stat">
-                <div class="stat-number">Dec 01, 2026</div>
+                <div class="stat-number">Dec 03, 2026</div>
                 <div class="stat-label">Última Reunión</div>
             </div>
         </div>
 
         <div class="controls">
             <div class="filter-row" id="filter-row">
-                <button class="filter-btn active" data-filter="all" onclick="filterMeetings('all')">Todas <span class="badge">11</span></button>
+                <button class="filter-btn active" data-filter="all" onclick="filterMeetings('all')">Todas <span class="badge">10</span></button>
 <button class="filter-btn" data-filter="regular-meeting" onclick="filterMeetings('regular-meeting')">Reunión Regular <span class="badge">4</span></button>
-<button class="filter-btn" data-filter="work-session" onclick="filterMeetings('work-session')">Sesión de Trabajo <span class="badge">3</span></button>
+<button class="filter-btn" data-filter="work-session" onclick="filterMeetings('work-session')">Sesión de Trabajo <span class="badge">2</span></button>
 <button class="filter-btn" data-filter="austin-housing-finance-corporation" onclick="filterMeetings('austin-housing-finance-corporation')">Corporación Financiera de Vivienda de Austin <span class="badge">2</span></button>
 <button class="filter-btn" data-filter="hybrid" onclick="filterMeetings('hybrid')">HYBRID <span class="badge">1</span></button>
 <button class="filter-btn" data-filter="special-called-meeting" onclick="filterMeetings('special-called-meeting')">Reunión Especial Convocada <span class="badge">1</span></button>
@@ -272,49 +272,11 @@
         <!-- Upcoming Meetings -->
         <div class="section-header section-header--upcoming">
             <h2>📅 Próximas Reuniones</h2>
-            <span class="section-count">1</span>
+            <span class="section-count">0</span>
             <div class="section-divider"></div>
         </div>
         <div id="upcoming-list">
-            
-        <div class="meeting-card meeting-card--upcoming" data-type="regular-meeting">
-            <div class="meeting-header">
-                <div>
-                    <div class="meeting-date">December 03, 2026</div>
-                    <div class="meeting-day">Thursday</div>
-                </div>
-                <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
-                    <div class="meeting-type">Reunión Regular</div>
-                    <div class="status-badge status-badge--upcoming">
-                        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                        Próxima
-                    </div>
-                </div>
-            </div>
-            
-                <div class="meeting-summary">
-                    <h3>Vista Previa de la Agenda</h3>
-                    <div class="summary-content"><p>Austin: Densidad, Desanexión, Procurador Municipal</p>
-<ul>
-<li>  <strong>Iniciativas de Vivienda y Desarrollo:</strong> Cambios significativos en la política incluyen audiencias públicas sobre la autorización de viviendas para tres y cuatro familias, medidas para reducir las barreras para proyectos de relleno residencial, y variaciones para viviendas 100% asequibles en la Zona de Barton Springs.</li>
-<li>  <strong>Límites de la Ciudad y Financiamiento Mayor:</strong> Múltiples audiencias públicas están programadas para la desanexión de propiedades bajo el Proyecto de Ley del Senado 1844, junto con la aprobación de más de $600 millones para instalaciones públicas y bonos esenciales para el aeropuerto.</li>
-<li>  <strong>Nuevo Liderazgo y Regulaciones Empresariales:</strong> Se nombrará a un nuevo Procurador Municipal, se adoptarán prioridades legislativas estatales revisadas, y se proponen nuevas regulaciones para negocios de centros de datos.</li>
-<li>  <strong>Programas Comunitarios e Infraestructura:</strong> El financiamiento para la intervención en la violencia comunitaria, la vivienda para personas con VIH y las iniciativas de equidad menstrual está en la agenda, junto con la aprobación de grandes contratos para senderos, puentes y mejoras de carreteras.</li>
-</ul></div>
-                </div>
-            <div class="meeting-links">
-                <a href="https://www.austintexas.gov/council/2026/20261203-reg" class="meeting-link meeting-link-secondary" target="_blank" rel="noopener">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                    Detalles de la Reunión (en inglés)</a>
-                <a href="https://services.austintexas.gov/edims/document.cfm?id=485964" class="meeting-link meeting-link-primary" target="_blank" rel="noopener">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-                Descargar Agenda (en inglés)</a>
-                <span class="meeting-links-spacer"></span>
-                <button class="btn-share-card" onclick="openShareModal('December 03, 2026','Regular Meeting','https://austincouncil.app')" title="Compartir this meeting">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-            Compartir</button>
-            </div>
-        </div>
+            <div class="no-meetings-section"><p>No hay reuniones programadas próximamente.</p></div>
         </div>
 
         <!-- Recent Meetings -->
@@ -325,6 +287,48 @@
         </div>
         <div id="recent-list">
             
+        <div class="meeting-card meeting-card--recent" data-type="regular-meeting">
+            <div class="meeting-header">
+                <div>
+                    <div class="meeting-date">December 03, 2026</div>
+                    <div class="meeting-day">Thursday</div>
+                </div>
+                <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
+                    <div class="meeting-type">Reunión Regular</div>
+                    <div class="status-badge status-badge--completed">
+                        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        Completada
+                    </div>
+                </div>
+            </div>
+            <div class="meeting-summary">
+                <h3>Lo que Hizo el Concejo</h3>
+                <div class="summary-content"><p>Austin aprueba normas para centros de datos y desanexaciones de terrenos</p>
+<ul>
+<li><strong>Aprobación de regulaciones para centros de datos:</strong> Se aprobó una ordenanza que modifica el Código Municipal para establecer una licencia de operador, normas operativas, infracciones y sanciones para los negocios de centros de datos, antes de futuras regulaciones de uso de suelo.</li>
+<li><strong>Aprobación de desanexaciones de propiedades:</strong> Se llevaron a cabo audiencias públicas y se aprobaron múltiples ordenanzas para desanexar decenas de propiedades que suman más de 20 acres, colindantes con Lake Austin y Manana Street, en el marco de la Ley Senatorial 1844 de Texas.</li>
+<li><strong>Inicio de exenciones para viviendas asequibles:</strong> Se adoptó una resolución para iniciar exenciones y enmiendas al código de desarrollo urbano específicas para cada sitio —incluidas modificaciones a las normas de la Iniciativa <em>Save Our Springs</em>— para permitir la culminación de un desarrollo de vivienda 100% asequible en Old Bee Caves Road, dentro de la zona de Barton Springs.</li>
+<li><strong>Nombramiento de la nueva Fiscal de la Ciudad:</strong> Se nombró a Deborah Thomas como la nueva Fiscal de la Ciudad (<em>City Attorney</em>) tras la aprobación de la Proposición H por parte de los votantes.</li>
+<li><strong>Aprobación de contratos y fondos para proyectos importantes:</strong> Se aprobaron gastos municipales y contratos significativos, incluidos $211 millones en deuda de obligación general exenta de impuestos para acondicionar propiedades de la ciudad destinadas a instalaciones públicas, un aumento de fondos de $10 millones para listas de rotación de ingeniería civil, y un contrato de construcción de casi $25 millones para mejoras de movilidad en South Lamar Boulevard.</li>
+<li><strong>Aplazamiento de proyectos en Saxon Acres:</strong> Se aplazó indefinidamente, a petición del solicitante, una enmienda al plan de vecindario y una solicitud de rezonificación para propiedades en Saxon Lane y El Mirando Street, las cuales buscaban cambiar el uso de suelo de residencial unifamiliar a multifamiliar.</li>
+</ul></div>
+            </div>
+            <div class="meeting-links">
+                <a href="/archives/meeting/20261203-reg/" class="meeting-link meeting-link-secondary">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    Detalles de la Reunión (en inglés)</a>
+                <a href="https://services.austintexas.gov/edims/document.cfm?id=486165" class="meeting-link meeting-link-secondary" target="_blank" rel="noopener">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                Agenda (en inglés)</a>
+                <a href="https://services.austintexas.gov/council_meetings/action_notes.cfm?mid=1534" class="meeting-link meeting-link-actions" target="_blank" rel="noopener">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                Acciones Tomadas (en inglés)</a>
+                <span class="meeting-links-spacer"></span>
+                <button class="btn-share-card" onclick="openShareModal('December 03, 2026','Regular Meeting','https://austincouncil.app')" title="Compartir this meeting">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            Compartir</button>
+            </div>
+        </div>
         <div class="meeting-card meeting-card--recent" data-type="work-session">
             <div class="meeting-header">
                 <div>
@@ -719,51 +723,6 @@
             Compartir</button>
             </div>
         </div>
-        <div class="meeting-card meeting-card--recent" data-type="work-session">
-            <div class="meeting-header">
-                <div>
-                    <div class="meeting-date">October 20, 2026</div>
-                    <div class="meeting-day">Tuesday</div>
-                </div>
-                <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
-                    <div class="meeting-type">Sesión de Trabajo</div>
-                    <div class="status-badge status-badge--completed">
-                        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                        Completada
-                    </div>
-                </div>
-            </div>
-            <div class="meeting-summary">
-                <h3>Lo que Hizo el Concejo</h3>
-                <div class="summary-content"><p><strong>Plan de Incendios Forestales de Austin y Progreso de Infraestructura</strong></p>
-<p>Esto es lo que sucedió en esta Sesión de Trabajo:</p>
-<ul>
-<li>  <strong>Actualización del Plan de Protección contra Incendios Forestales:</strong> El Concejo Municipal recibió una presentación sobre el Plan de Protección contra Incendios Forestales Comunitarios de Austin y el Condado de Travis 2026 actualizado, un marco no regulatorio con 71 recomendaciones para la preparación y mitigación. El plan es crucial para la resiliencia regional ante incendios forestales y la elegibilidad para fondos de subvención.</li>
-<li>  <strong>Preocupaciones sobre la Asequibilidad y el Desarrollo:</strong> Las discusiones del Concejo se centraron en los posibles impactos de las recomendaciones del plan de incendios forestales, en particular una distancia de separación sugerida de 50 pies entre estructuras y nuevos estándares de materiales de construcción. Los miembros del Concejo expresaron preocupaciones sobre cómo esto podría afectar la asequibilidad de la vivienda y los tipos de vivienda de la "clase media desatendida".</li>
-<li>  <strong>Éxito de los Proyectos de Capital:</strong> El departamento de Servicios de Entrega de Proyectos de Capital (Capital Delivery Services) informó al Concejo sobre su gestión de 467 proyectos de infraestructura por un total de $10 mil millones. Desde 2023, el departamento ha avanzado 225 proyectos a la fase de construcción y ha completado 233, gastando $2.3 mil millones en mejoras para la ciudad.</li>
-<li>  <strong>Proyectos Clave de Infraestructura Destacados:</strong> Entre los principales proyectos actualmente en construcción se incluyen la expansión del Centro de Convenciones de Austin (en camino para su finalización en 2028), mejoras en Slaughter Lane, y actualizaciones a gran escala de los sistemas de agua y aguas residuales.</li>
-<li>  <strong>Lanzamiento de Nuevas Herramientas de Transparencia:</strong> Para mejorar la rendición de cuentas pública, la ciudad lanzó el Panel de Bonos de Austin (Austin Bond Dashboard) y nuevos informes trimestrales del programa de bonos, ofreciendo una visión más clara del progreso y el rendimiento de la inversión de capital.</li>
-<li>  <strong>Coordinación de Proyectos de Servicios Públicos:</strong> Los miembros del Concejo plantearon preguntas sobre el alcance de la participación de Servicios de Entrega de Proyectos de Capital con los proyectos de Austin Water en comparación con los de Austin Energy, lo que provocó una discusión sobre la colaboración futura para maximizar la eficiencia.</li>
-</ul></div>
-            </div>
-            <div class="meeting-links">
-                <a href="/archives/meeting/20261020-wrk/" class="meeting-link meeting-link-secondary">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                    Detalles de la Reunión (en inglés)</a>
-                <a href="https://services.austintexas.gov/edims/document.cfm?id=483284" class="meeting-link meeting-link-secondary" target="_blank" rel="noopener">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-                Agenda (en inglés)</a>
-                <a href="http://austintx.swagit.com/play/404461/0/" class="meeting-link meeting-link-video" target="_blank" rel="noopener">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-                Ver Video (en inglés)</a><a href="https://services.austintexas.gov/edims/document.cfm?id=483717" class="meeting-link meeting-link-transcript" target="_blank" rel="noopener">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-                Transcripción (en inglés)</a>
-                <span class="meeting-links-spacer"></span>
-                <button class="btn-share-card" onclick="openShareModal('October 20, 2026','Work Session','https://austincouncil.app')" title="Compartir this meeting">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-            Compartir</button>
-            </div>
-        </div>
             
             
         </div>
@@ -785,7 +744,7 @@
             <a href="/es/feed.xml">Canal RSS</a> &nbsp;|&nbsp;
             <a href="https://github.com/cyowell/austin-meeting-monitor">GitHub</a>
         </p>
-        <p style="margin-top:8px;color:#9ca3af;font-size:.82em">Última actualización: December 03, 2026 at 04:14 PM</p>
+        <p style="margin-top:8px;color:#9ca3af;font-size:.82em">Última actualización: December 04, 2026 at 12:30 PM</p>
     </footer>
 
     <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
